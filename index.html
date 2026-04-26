@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEMINI OMEGA V15.5 | CYBERPUNK</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fa-solid fa-microchip"></i> LOGS</h2>
+            </div>
+            <div id="history-accordion" class="history-container"></div>
+        </aside>
+
+        <main class="chat-area">
+            <header class="cyber-header">
+                <div class="header-left">
+                    <button id="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+                    <h1>MINI GEMINI <span class="neon-text">OMEGA</span></h1>
+                </div>
+                <div class="header-right">
+                    <span id="model-status" class="status-badge">Model: Initializing...</span>
+                    <button id="audio-toggle" class="audio-btn"><i class="fa-solid fa-volume-xmark"></i></button>
+                </div>
+            </header>
+
+            <div id="chat-display" class="chat-display">
+                <div class="ai-msg">SISTEMA ONLINE. Esperando parámetros...</div>
+            </div>
+
+            <div class="input-zone">
+                <div class="input-actions">
+                    <label for="file-upload" class="action-btn"><i class="fa-solid fa-paperclip"></i></label>
+                    <input type="file" id="file-upload" multiple hidden>
+                    <button id="new-chat" class="action-btn" title="Nuevo Chat"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <textarea id="user-input" placeholder="Escribe un comando o adjunta archivos..."></textarea>
+                <button id="send-btn" class="send-btn"><i class="fa-solid fa-terminal"></i></button>
+            </div>
+        </main>
+    </div>
+
+    <div id="modal-pro" class="modal">
+        <div class="modal-content">
+            <h2 class="neon-yellow">ACCESO RESTRINGIDO (403/429)</h2>
+            <p>Se requiere una nueva API KEY para continuar con la sesión Pro.</p>
+            <input type="text" id="pro-api-key" placeholder="Introduce tu API KEY de Google AI Studio">
+            <button id="save-pro-key">INYECTAR KEY</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
